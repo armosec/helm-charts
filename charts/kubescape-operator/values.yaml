@@ -71,6 +71,13 @@ kubescape-operator:
       image:
         repository: quay.io/armosec/node-agent
   operator:
+    # 1.42.0 ships operator v0.2.209, whose ContainerProfile watcher accepts any live pod of a
+    # Deployment, so profiles left by deleted ReplicaSets keep getting relevancy scans
+    # (SUB-10489). v0.2.279 includes kubescape/operator#574, which matches the pod's
+    # pod-template-hash to the profile's. Drop this pin once the kubescape-operator
+    # dependency ships v0.2.279 or later.
+    image:
+      tag: v0.2.279
     rulesUpdateConfig:
       enabled: true
       interval: 5m

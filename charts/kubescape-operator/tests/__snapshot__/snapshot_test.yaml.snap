@@ -2576,7 +2576,7 @@ minimal capabilities:
                   value: info
                 - name: KS_LOGGER_NAME
                   value: zap
-              image: quay.io/kubescape/operator:v0.2.209
+              image: quay.io/kubescape/operator:v0.2.279
               imagePullPolicy: IfNotPresent
               livenessProbe:
                 httpGet:
@@ -3927,8 +3927,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: armosec-kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.42.0_private.1
-        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.1
+        app.kubernetes.io/version: 1.42.0_private.2
+        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.2
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete
@@ -3951,8 +3951,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: armosec-kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.42.0_private.1
-        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.1
+        app.kubernetes.io/version: 1.42.0_private.2
+        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.2
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete
@@ -6542,7 +6542,7 @@ sbom scanner sidecar uses armosec node-agent image:
                   value: info
                 - name: KS_LOGGER_NAME
                   value: zap
-              image: quay.io/kubescape/operator:v0.2.209
+              image: quay.io/kubescape/operator:v0.2.279
               imagePullPolicy: IfNotPresent
               livenessProbe:
                 httpGet:
@@ -7893,8 +7893,8 @@ sbom scanner sidecar uses armosec node-agent image:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: armosec-kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.42.0_private.1
-        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.1
+        app.kubernetes.io/version: 1.42.0_private.2
+        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.2
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete
@@ -7917,8 +7917,8 @@ sbom scanner sidecar uses armosec node-agent image:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: armosec-kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.42.0_private.1
-        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.1
+        app.kubernetes.io/version: 1.42.0_private.2
+        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.2
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete
@@ -10510,7 +10510,7 @@ synchronizer enabled when server is configured:
                   value: info
                 - name: KS_LOGGER_NAME
                   value: zap
-              image: quay.io/kubescape/operator:v0.2.209
+              image: quay.io/kubescape/operator:v0.2.279
               imagePullPolicy: IfNotPresent
               livenessProbe:
                 httpGet:
@@ -12653,8 +12653,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: armosec-kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.42.0_private.1
-        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.1
+        app.kubernetes.io/version: 1.42.0_private.2
+        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.2
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete
@@ -12677,8 +12677,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: armosec-kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.42.0_private.1
-        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.1
+        app.kubernetes.io/version: 1.42.0_private.2
+        helm.sh/chart: armosec-kubescape-operator-1.42.0_private.2
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete
