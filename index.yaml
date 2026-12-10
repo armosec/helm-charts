@@ -32,6 +32,21 @@ entries:
     - https://github.com/armosec/helm-charts/releases/download/armosec-kubescape-operator-1.42.0+private.2/armosec-kubescape-operator-1.42.0+private.2.tgz
     version: 1.42.0+private.2
   - apiVersion: v2
+    appVersion: 1.42.0+private.3
+    created: "2026-12-10T11:07:43.989259558Z"
+    dependencies:
+    - name: kubescape-operator
+      repository: https://kubescape.github.io/helm-charts/
+      version: 1.42.0
+    description: Kubescape is an E2E Kubernetes cluster security platform
+    digest: b1abfcb7062b9dc150bc404540c709d99bd62d964b249dd32d22797b35979e99
+    kubeVersion: '>=1.28.0-0'
+    name: armosec-kubescape-operator
+    type: application
+    urls:
+    - https://github.com/armosec/helm-charts/releases/download/armosec-kubescape-operator-1.42.0+private.3/armosec-kubescape-operator-1.42.0+private.3.tgz
+    version: 1.42.0+private.3
+  - apiVersion: v2
     appVersion: 1.42.0-private.rc3
     created: "2026-11-24T08:30:20.874575499Z"
     dependencies:
@@ -598,6 +613,21 @@ entries:
     - https://github.com/armosec/helm-charts/releases/download/rapid7-operator-1.42.0+private.2/rapid7-operator-1.42.0+private.2.tgz
     version: 1.42.0+private.2
   - apiVersion: v2
+    appVersion: 1.42.0+private.3
+    created: "2026-12-10T11:07:44.284006134Z"
+    dependencies:
+    - name: kubescape-operator
+      repository: https://kubescape.github.io/helm-charts/
+      version: 1.42.0
+    description: Rapid7 Operator for Kubernetes security
+    digest: 6ab46293a7773fa7860425573525fd5f3eeae281b6c577a90e8613e01c5dca5b
+    kubeVersion: '>=1.28.0-0'
+    name: rapid7-operator
+    type: application
+    urls:
+    - https://github.com/armosec/helm-charts/releases/download/rapid7-operator-1.42.0+private.3/rapid7-operator-1.42.0+private.3.tgz
+    version: 1.42.0+private.3
+  - apiVersion: v2
     appVersion: 1.42.0-private.rc3
     created: "2026-11-24T08:30:21.199981844Z"
     dependencies:
@@ -1048,4 +1078,4 @@ entries:
     urls:
     - https://github.com/armosec/helm-charts/releases/download/rapid7-operator-1.30.0%2Bprivate.1/rapid7-operator-1.30.0%2Bprivate.1.tgz
     version: 1.30.0+private.1
-generated: "2026-12-07T15:27:42.240115977Z"
+generated: "2026-12-10T11:07:44.284678844Z"
