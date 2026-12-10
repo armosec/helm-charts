@@ -27,7 +27,11 @@ kubescape-operator:
     config:
       maxSBOMSize: 33554432
     image:
-      tag: v0.3.605
+      # v0.3.611 includes kubescape/kubevuln#1304 (SUB-10605): RHEL/UBI images no longer
+      # report upstream CVEs on binary-cataloged copies of RPM-owned files (e.g. nginx
+      # "fixed in 1.30.7" on Red Hat's backported 1.26.3), and adaptive mode trusts the
+      # Red Hat feed for redhat/centos/rockylinux/almalinux.
+      tag: v0.3.611
     sbomScanner:
       enabled: true
   nodeAgent:
