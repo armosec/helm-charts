@@ -1,0 +1,38 @@
+---
+type:    feature
+status:  in-progress
+owner:   armosec/node-agent
+scope:   repo
+related_code:
+  - charts/kubescape-operator/values.yaml
+  - charts/rapid7-operator/values.yaml
+---
+
+# AI Sandbox L7 gateway in the private charts
+
+Both wrapper charts (from `1.43.0-private.rc1`) carry upstream kubescape-operator 1.43.0's sandbox
+gateway: a host-network DaemonSet (Envoy, node controller, processor) that node-agent redirects
+sandboxed pods' egress to. It is **off by default** (`capabilities.sandboxGateway: disable`).
+
+## What the private charts change
+
+Only the processor image. `sandboxGateway.processor.image` is
+`quay.io/armosec/sandbox-gateway-processor`, ARMO's build from `armosec/private-node-agent`
+(credential masking and upload of captures and verdicts to the events collector). It is released with
+the agent and carries the same `v0.0.N` tag as `nodeAgent.image.tag`; bump both together. Envoy, the
+node controller and the drain helper stay on the upstream images.
+
+## Enabling it on a cluster
+
+| Value | Why |
+|---|---|
+| `kubescape-operator.capabilities.sandboxGateway: enable` | renders the gateway, its RBAC and the operator's issuer and trust webhook |
+| `kubescape-operator.sandboxGateway.captureConfig.reportReceiverUrl` | the env's report receiver (`https://...`). Empty: no capture config is downloaded and the processor records nothing |
+| `OTEL_EVENTS_EXPORTER_ENDPOINT` (and other `OTEL_EVENTS_*`) in `kubescape-operator.nodeAgent.env` | the chart copies them to the processor; with an endpoint set it also mounts the cloud secret at `/etc/credentials`. Without it, verdicts and captures are not uploaded |
+
+`nodeAgent.env` is a list, so a values file that sets it replaces the chart's own entries: keep
+`IGNORERULEBINDINGS` in it. The gateway needs Kubernetes 1.30 or later, `capabilities.operator` and
+`capabilities.admissionController` on, and `certificates.strategy: template`; the render fails otherwise.
+
+The per-env values for ARMO's own clusters live in `kubernetes-deployment`
+(`armo-main/armo-env/infra/values/<env>/kubescape-values.yaml`).

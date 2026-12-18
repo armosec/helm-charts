@@ -1,0 +1,68 @@
+suite: Sandbox gateway
+templates:
+  - charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
+capabilities:
+  majorVersion: 1
+  minorVersion: 30
+  apiVersions:
+    - batch/v1
+tests:
+  - it: is off by default
+    set:
+      kubescape-operator:
+        account: 9e6c0c2c-6bd0-4919-815b-55030de7c9a0
+        accessKey: f304d73b-d43c-412b-82ea-e4c859493ce6
+        clusterName: kind-kind
+    asserts:
+      - hasDocuments:
+          count: 0
+
+  - it: runs ARMO's processor with the events endpoint and credentials when enabled
+    set:
+      kubescape-operator:
+        account: 9e6c0c2c-6bd0-4919-815b-55030de7c9a0
+        accessKey: f304d73b-d43c-412b-82ea-e4c859493ce6
+        server: api.armosec.io
+        clusterName: kind-kind
+        capabilities:
+          sandboxGateway: enable
+        sandboxGateway:
+          captureConfig:
+            reportReceiverUrl: https://report.armo.cloud
+        nodeAgent:
+          env:
+            - name: IGNORERULEBINDINGS
+              value: true
+            - name: OTEL_EVENTS_EXPORTER_ENDPOINT
+              value: ai-sandbox-otel.example:4317
+            - name: OTEL_EVENTS_SANDBOX_GATING
+              value: "true"
+    asserts:
+      - hasDocuments:
+          count: 1
+      - matchRegex:
+          path: spec.template.spec.containers[?(@.name == "processor")].image
+          pattern: ^quay\.io/armosec/sandbox-gateway-processor:v0\.0\.[0-9]+$
+      - contains:
+          path: spec.template.spec.containers[?(@.name == "processor")].env
+          content:
+            name: OTEL_EVENTS_EXPORTER_ENDPOINT
+            value: ai-sandbox-otel.example:4317
+      - contains:
+          path: spec.template.spec.containers[?(@.name == "processor")].env
+          content:
+            name: OTEL_EVENTS_SANDBOX_GATING
+            value: "true"
+      - contains:
+          path: spec.template.spec.containers[?(@.name == "processor")].volumeMounts
+          content:
+            name: cloud-secret
+            mountPath: /etc/credentials
+            readOnly: true
+      - contains:
+          path: spec.template.spec.containers[?(@.name == "node-controller")].args
+          content: --report-receiver-url=https://report.armo.cloud
+      - contains:
+          path: spec.template.spec.imagePullSecrets
+          content:
+            name: armosec-readonly
