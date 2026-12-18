@@ -34,5 +34,9 @@ node controller and the drain helper stay on the upstream images.
 `IGNORERULEBINDINGS` in it. The gateway needs Kubernetes 1.30 or later, `capabilities.operator` and
 `capabilities.admissionController` on, and `certificates.strategy: template`; the render fails otherwise.
 
+**Not supported on GKE Autopilot.** The gateway runs on the host network with the BPF capability, and
+no Autopilot `WorkloadAllowlist` covers it (the vendored allowlists under `gke-allowlist/` cover
+node-agent only), so Autopilot rejects its pods. Leave it off there.
+
 The per-env values for ARMO's own clusters live in `kubernetes-deployment`
 (`armo-main/armo-env/infra/values/<env>/kubescape-values.yaml`).
