@@ -20,6 +20,7 @@ kubescape-operator:
     nodeSbomGeneration: disable
     remediation: enable
     runtimeDetection: enable
+    sandboxGateway: disable
     seccompProfileBackend: crd
     vulnerabilityScan: disable
   excludeNamespaces: "kubescape,kube-system,kube-public,kube-node-lease,kubeconfig,gmp-system,gmp-public,cortex-agent"
@@ -30,12 +31,6 @@ kubescape-operator:
   kubevuln:
     config:
       maxSBOMSize: 33554432
-    image:
-      # v0.3.611 includes kubescape/kubevuln#1304 (SUB-10605): RHEL/UBI images no longer
-      # report upstream CVEs on binary-cataloged copies of RPM-owned files (e.g. nginx
-      # "fixed in 1.30.7" on Red Hat's backported 1.26.3), and adaptive mode trusts the
-      # Red Hat feed for redhat/centos/rockylinux/almalinux.
-      tag: v0.3.611
     sbomScanner:
       enabled: true
   nodeAgent:
@@ -75,7 +70,7 @@ kubescape-operator:
         value: true
     image:
       repository: quay.io/armosec/node-agent
-      tag: v0.0.613
+      tag: v0.0.667
     resources:
       limits:
         memory: 1000Mi
@@ -86,6 +81,15 @@ kubescape-operator:
     rulesUpdateConfig:
       enabled: true
       interval: 5m
+  # AI Sandbox L7 gateway: off by default (as upstream). Enable per cluster with
+  # capabilities.sandboxGateway=enable plus sandboxGateway.captureConfig.reportReceiverUrl for the env.
+  # The processor copies the OTEL_EVENTS_* entries of nodeAgent.env and mounts the cloud secret.
+  sandboxGateway:
+    processor:
+      # ARMO's processor build (masking + upload to the events collector) replaces the OSS one.
+      image:
+        repository: quay.io/armosec/sandbox-gateway-processor
+        tag: v0.0.667
   storage:
     # Rapid7 uses backend-storage (nodeAgent.config.extra.backendStorageEnabled=true) and does not
     # run the in-cluster storage aggregated APIServer. Base chart <=1.40.2 derived this implicitly

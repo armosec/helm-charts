@@ -41,6 +41,9 @@ jobs:
 
       - name: Install Helm
         uses: azure/setup-helm@v3.5
+        with:
+          # Unpinned falls back to v3.9.0, which cannot parse 1.43.0's {{ continue }}.
+          version: 'v3.17.1'
 
       - name: Install Python
         uses: actions/setup-python@v5
