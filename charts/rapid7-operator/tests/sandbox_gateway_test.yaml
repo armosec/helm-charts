@@ -43,11 +43,11 @@ tests:
       # The processor and node-agent come from the same private-node-agent release: bump both.
       - equal:
           path: spec.template.spec.containers[?(@.name == "processor")].image
-          value: quay.io/armosec/sandbox-gateway-processor:v0.0.667
+          value: quay.io/armosec/sandbox-gateway-processor:v0.0.676
         template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
       - matchRegex:
           path: data["daemonset-template.yaml"]
-          pattern: 'image: "?quay\.io/armosec/node-agent:v0\.0\.667"?'
+          pattern: 'image: "?quay\.io/armosec/node-agent:v0\.0\.676"?'
         template: charts/kubescape-operator/templates/node-agent/template-configmap.yaml
       - contains:
           path: spec.template.spec.containers[?(@.name == "processor")].env

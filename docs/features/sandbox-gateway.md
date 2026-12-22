@@ -40,3 +40,7 @@ node-agent only), so Autopilot rejects its pods. Leave it off there.
 
 The per-env values for ARMO's own clusters live in `kubernetes-deployment`
 (`armo-main/armo-env/infra/values/<env>/kubescape-values.yaml`).
+
+## Private node-agent tags and sandboxPolicy
+
+The upstream chart decides from the node-agent tag whether `nodeAgent.sandboxPolicy.image` and `controlRoot` are required. It reads the private `v0.0.x` tags as a node-agent older than v0.3.389, so with `sandboxPolicy` on it refused to render without them. Both charts here set placeholders (`image: "unused-by-current-node-agent"`, `controlRoot: /var/run/kubescape-sandbox`); current node-agents ignore both. Do not enable `nodeAgent.sandboxPolicy.startGate.startupTaint` with a private tag: the same version check refuses it.

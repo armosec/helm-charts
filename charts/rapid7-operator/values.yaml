@@ -70,7 +70,12 @@ kubescape-operator:
         value: true
     image:
       repository: quay.io/armosec/node-agent
-      tag: v0.0.667
+      tag: v0.0.676
+    # The upstream chart reads the private v0.0.x tag as a pre-v0.3.389 node-agent and then requires these two
+    # when sandboxPolicy is enabled; current node-agents ignore them.
+    sandboxPolicy:
+      image: "unused-by-current-node-agent"
+      controlRoot: /var/run/kubescape-sandbox
     resources:
       limits:
         memory: 1000Mi
@@ -89,7 +94,7 @@ kubescape-operator:
       # ARMO's processor build (masking + upload to the events collector) replaces the OSS one.
       image:
         repository: quay.io/armosec/sandbox-gateway-processor
-        tag: v0.0.667
+        tag: v0.0.676
   storage:
     # Rapid7 uses backend-storage (nodeAgent.config.extra.backendStorageEnabled=true) and does not
     # run the in-cluster storage aggregated APIServer. Base chart <=1.40.2 derived this implicitly
