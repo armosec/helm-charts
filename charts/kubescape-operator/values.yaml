@@ -18,6 +18,7 @@ kubescape-operator:
     nodeProfileService: enable
     remediation: enable
     runtimeDetection: enable
+    sandboxGateway: disable
   excludeNamespaces: "kubescape,kube-system,kube-public,kube-node-lease,kubeconfig,gmp-system,gmp-public,cortex-agent"
   imagePullSecret:
     server: quay.io
@@ -26,12 +27,6 @@ kubescape-operator:
   kubevuln:
     config:
       maxSBOMSize: 33554432
-    image:
-      # v0.3.611 includes kubescape/kubevuln#1304 (SUB-10605): RHEL/UBI images no longer
-      # report upstream CVEs on binary-cataloged copies of RPM-owned files (e.g. nginx
-      # "fixed in 1.30.7" on Red Hat's backported 1.26.3), and adaptive mode trusts the
-      # Red Hat feed for redhat/centos/rockylinux/almalinux.
-      tag: v0.3.611
     sbomScanner:
       enabled: true
   nodeAgent:
@@ -66,7 +61,12 @@ kubescape-operator:
         value: true
     image:
       repository: quay.io/armosec/node-agent
-      tag: v0.0.613
+      tag: v0.0.676
+    # The upstream chart reads the private v0.0.x tag as a pre-v0.3.389 node-agent and then requires these two
+    # when sandboxPolicy is enabled; current node-agents ignore them.
+    sandboxPolicy:
+      image: "unused-by-current-node-agent"
+      controlRoot: /var/run/kubescape-sandbox
     resources:
       limits:
         memory: 1000Mi
@@ -75,19 +75,15 @@ kubescape-operator:
       image:
         repository: quay.io/armosec/node-agent
   operator:
-    # 1.42.0 ships operator v0.2.209, whose ContainerProfile watcher accepts any live pod of a
-    # Deployment, so profiles left by deleted ReplicaSets keep getting relevancy scans
-    # (SUB-10489). v0.2.279 includes kubescape/operator#574, which matches the pod's
-    # pod-template-hash to the profile's. Drop this pin once the kubescape-operator
-    # dependency ships v0.2.279 or later.
-    image:
-      tag: v0.2.279
     rulesUpdateConfig:
       enabled: true
       interval: 5m
-  storage:
-    # 1.42.0 ships storage v0.0.382, whose cleanup aborts with "database is locked" on
-    # clusters with steady writes (kubescape/storage#521). Drop this pin once the
-    # kubescape-operator dependency ships v0.0.415 or later.
-    image:
-      tag: v0.0.415
+  # AI Sandbox L7 gateway: off by default (as upstream). Enable per cluster with
+  # capabilities.sandboxGateway=enable plus sandboxGateway.captureConfig.reportReceiverUrl for the env.
+  # The processor copies the OTEL_EVENTS_* entries of nodeAgent.env and mounts the cloud secret.
+  sandboxGateway:
+    processor:
+      # ARMO's processor build (masking + upload to the events collector) replaces the OSS one.
+      image:
+        repository: quay.io/armosec/sandbox-gateway-processor
+        tag: v0.0.676

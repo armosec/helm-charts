@@ -1,0 +1,79 @@
+suite: Sandbox gateway
+capabilities:
+  majorVersion: 1
+  minorVersion: 30
+  apiVersions:
+    - batch/v1
+tests:
+  - it: is off by default
+    set:
+      kubescape-operator:
+        account: test-account
+        accessKey: test-access-key
+        clusterName: kind-kind
+    asserts:
+      - hasDocuments:
+          count: 0
+        template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
+
+  - it: runs ARMO's processor with the events endpoint and credentials when enabled
+    set:
+      kubescape-operator:
+        account: test-account
+        accessKey: test-access-key
+        server: api.armosec.io
+        clusterName: kind-kind
+        capabilities:
+          sandboxGateway: enable
+        sandboxGateway:
+          captureConfig:
+            reportReceiverUrl: https://report.armo.cloud
+        nodeAgent:
+          env:
+            - name: IGNORERULEBINDINGS
+              value: true
+            - name: OTEL_EVENTS_EXPORTER_ENDPOINT
+              value: ai-sandbox-otel.example:4317
+            - name: OTEL_EVENTS_SANDBOX_GATING
+              value: "true"
+    asserts:
+      - hasDocuments:
+          count: 1
+        template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
+      # The processor and node-agent come from the same private-node-agent release: bump both.
+      - equal:
+          path: spec.template.spec.containers[?(@.name == "processor")].image
+          value: quay.io/armosec/sandbox-gateway-processor:v0.0.676
+        template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
+      - matchRegex:
+          path: data["daemonset-template.yaml"]
+          pattern: 'image: "?quay\.io/armosec/node-agent:v0\.0\.676"?'
+        template: charts/kubescape-operator/templates/node-agent/template-configmap.yaml
+      - contains:
+          path: spec.template.spec.containers[?(@.name == "processor")].env
+          content:
+            name: OTEL_EVENTS_EXPORTER_ENDPOINT
+            value: ai-sandbox-otel.example:4317
+        template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
+      - contains:
+          path: spec.template.spec.containers[?(@.name == "processor")].env
+          content:
+            name: OTEL_EVENTS_SANDBOX_GATING
+            value: "true"
+        template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
+      - contains:
+          path: spec.template.spec.containers[?(@.name == "processor")].volumeMounts
+          content:
+            name: cloud-secret
+            mountPath: /etc/credentials
+            readOnly: true
+        template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
+      - contains:
+          path: spec.template.spec.containers[?(@.name == "node-controller")].args
+          content: --report-receiver-url=https://report.armo.cloud
+        template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
+      - contains:
+          path: spec.template.spec.imagePullSecrets
+          content:
+            name: armosec-readonly
+        template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
