@@ -10,8 +10,8 @@ related_code:
 
 # AI Sandbox L7 gateway in the private charts
 
-Both wrapper charts (from `1.43.0-private.rc1`) carry upstream kubescape-operator 1.43.0's sandbox
-gateway: a host-network DaemonSet (Envoy, node controller, processor) that node-agent redirects
+Both wrapper charts (from `1.43.0-private.rc1`; `1.44.0-private.rc1` is on upstream 1.44.0) carry
+upstream kubescape-operator's sandbox gateway: a host-network DaemonSet (Envoy, node controller, processor) that node-agent redirects
 sandboxed pods' egress to. It is **off by default** (`capabilities.sandboxGateway: disable`).
 
 ## What the private charts change
@@ -21,6 +21,10 @@ Only the processor image. `sandboxGateway.processor.image` is
 (credential masking and upload of captures and verdicts to the events collector). It is released with
 the agent and carries the same `v0.0.N` tag as `nodeAgent.image.tag`; bump both together. Envoy, the
 node controller and the drain helper stay on the upstream images.
+
+The chart decides some processor flags from the image tag, and it can read only upstream release tags.
+So the private charts set `sandboxGateway.processor.knowsListener: true`: the processor from
+private-node-agent v0.0.695 and later is built on sandbox-gateway v0.2.0 and takes `--listener-port`.
 
 ## Enabling it on a cluster
 
@@ -43,4 +47,4 @@ The per-env values for ARMO's own clusters live in `kubernetes-deployment`
 
 ## Private node-agent tags and sandboxPolicy
 
-The upstream chart decides from the node-agent tag whether `nodeAgent.sandboxPolicy.image` and `controlRoot` are required. It reads the private `v0.0.x` tags as a node-agent older than v0.3.389, so with `sandboxPolicy` on it refused to render without them. Both charts here set placeholders (`image: "unused-by-current-node-agent"`, `controlRoot: /var/run/kubescape-sandbox`); current node-agents ignore both. Do not enable `nodeAgent.sandboxPolicy.startGate.startupTaint` with a private tag: the same version check refuses it.
+The upstream chart decides from the node-agent tag whether `nodeAgent.sandboxPolicy.image` and `controlRoot` are required, and whether `startGate.startupTaint` and `sandboxGateway.netnsUpstream` may be on. It reads the private `v0.0.x` tags as a node-agent older than v0.3.389. From `1.44.0-private.rc1`, both charts set `nodeAgent.sandboxPolicy.privateBuild: true` (upstream 1.44.0), so these tag checks are skipped. The placeholders (`image: "unused-by-current-node-agent"`, `controlRoot: /var/run/kubescape-sandbox`) are no longer needed and are kept until SUB-10849 removes them; current node-agents ignore both.

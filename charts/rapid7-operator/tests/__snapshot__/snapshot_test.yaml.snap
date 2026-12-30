@@ -1,7 +1,7 @@
 minimal capabilities:
   1: |
     raw: |
-      Thank you for installing kubescape-operator version 1.43.0.
+      Thank you for installing kubescape-operator version 1.44.0.
 
 
 
@@ -30,8 +30,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/infra: credentials
         tier: ks-control-plane
@@ -77,8 +77,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/infra: config
         kubescape.io/tier: core
@@ -107,8 +107,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -129,8 +129,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -150,8 +150,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-critical
@@ -537,8 +537,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent
@@ -691,8 +691,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent
@@ -782,8 +782,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -801,8 +801,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-hostdata-gc
@@ -835,8 +835,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-hostdata-gc
@@ -861,8 +861,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent
@@ -889,8 +889,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent
@@ -898,7 +898,7 @@ minimal capabilities:
   24: |
     apiVersion: v1
     data:
-      daemonset-template.yaml: "apiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  name: \"{{ .Name }}\"\n  namespace: kubescape\n  annotations:\n    \n  labels:\n    helm.sh/chart: kubescape-operator-1.43.0\n    app.kubernetes.io/name: kubescape-operator\n    app.kubernetes.io/instance: RELEASE-NAME\n    app.kubernetes.io/component: node-agent\n    app.kubernetes.io/version: \"1.43.0\"\n    app.kubernetes.io/managed-by: Helm\n    app.kubernetes.io/part-of: kubescape\n    app: node-agent\n    tier: ks-control-plane\n    kubescape.io/ignore: \"true\"\n    kubescape.io/tier: \"core\"\n    kubescape.io/managed-by: operator-autoscaler\n    kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\nspec:\n  updateStrategy:\n    type: RollingUpdate\n    rollingUpdate:\n      maxSurge: 0\n      maxUnavailable: 1\n  selector:\n    matchLabels:\n      app.kubernetes.io/name: kubescape-operator\n      app.kubernetes.io/instance: RELEASE-NAME\n      app.kubernetes.io/component: node-agent\n      kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\n  template:\n    metadata:\n      annotations:\n        \n        checksum/node-agent-config: 3a968347e0ac1eb921b3322aa80a155f1f08931c89fd62fc56c0d2fae4ad5102\n        checksum/cloud-secret: 435193bc039d949c849ba4b141adeb4836e4d0fdcc4bf0b9588d0e36de86c424\n        checksum/cloud-config: 647220e45fe9b71261b153cab1778b0e9af6b5588bca55320606c7279c32b578\n      labels:\n        helm.sh/chart: kubescape-operator-1.43.0\n        app.kubernetes.io/name: kubescape-operator\n        app.kubernetes.io/instance: RELEASE-NAME\n        app.kubernetes.io/component: node-agent\n        app.kubernetes.io/version: \"1.43.0\"\n        app.kubernetes.io/managed-by: Helm\n        app.kubernetes.io/part-of: kubescape\n        app: node-agent\n        tier: ks-control-plane\n        kubescape.io/ignore: \"true\"\n        kubescape.io/tier: \"core\"\n        kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\n    spec:\n      securityContext:\n        appArmorProfile:\n          type: Unconfined\n      imagePullSecrets:\n      - name: \"armosec-readonly\"\n      priorityClassName: kubescape-critical\n      serviceAccountName: node-agent\n      automountServiceAccountToken: true\n      hostPID: true\n      volumes:\n      \n      - hostPath:\n          path: /\n        name: host\n      - hostPath:\n          path: /var/lib/kubelet\n        name: kubeletdir\n      - hostPath:\n          path: /run\n        name: run\n      - hostPath:\n          path: /var\n        name: var\n      - hostPath:\n          path: /sys/fs/cgroup\n        name: cgroup\n      - hostPath:\n          path: /lib/modules\n        name: modules\n      - hostPath:\n          path: /sys/fs/bpf\n        name: bpffs\n      - hostPath:\n          path: /sys/kernel/debug\n        name: debugfs\n      - hostPath:\n          path: /boot\n        name: boot\n      - emptyDir: null\n        name: data\n      - emptyDir: null\n        name: profiles\n      - hostPath:\n          path: /\n          type: Directory\n        name: host-filesystem\n      - name: cloud-secret\n        secret:\n          secretName: cloud-secret\n      - name: ks-cloud-config\n        configMap:\n          name: ks-cloud-config\n          items:\n            - key: \"clusterData\"\n              path: \"clusterData.json\"\n      - name: config\n        configMap:\n          name: node-agent\n          items:\n            - key: \"config.json\"\n              path: \"config.json\"\n      containers:\n      \n      - name: node-agent\n        image: \"quay.io/armosec/node-agent:v0.0.676\"\n        imagePullPolicy: IfNotPresent\n        livenessProbe:\n          httpGet:\n            path: /livez\n            port: 7888\n          periodSeconds: 3\n        readinessProbe:\n          httpGet:\n            path: /readyz\n            port: 7888\n          periodSeconds: 3\n        startupProbe:\n          httpGet:\n            path: /readyz\n            port: 7888\n          periodSeconds: 10\n          failureThreshold: 30\n          timeoutSeconds: 1\n        resources:\n          \n          requests:\n            cpu: \"{{ .Resources.Requests.CPU }}\"\n            memory: \"{{ .Resources.Requests.Memory }}\"\n          limits:\n            cpu: \"{{ .Resources.Limits.CPU }}\"\n            memory: \"{{ .Resources.Limits.Memory }}\"\n        env:\n          \n          - name: GOMEMLIMIT\n            value: \"{{ .GoMemLimit }}\"\n          - name: HOST_ROOT\n            value: \"/host\"\n          - name: KS_LOGGER_LEVEL\n            value: \"info\"\n          - name: KS_LOGGER_NAME\n            value: \"zap\"\n          - name: NODE_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: spec.nodeName\n          - name: POD_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: metadata.name\n          - name: NAMESPACE_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: metadata.namespace\n          - name: CPU_LIMIT_MILLIS\n            valueFrom:\n              resourceFieldRef:\n                resource: limits.cpu\n                divisor: \"1m\"\n          - name: KUBELET_ROOT\n            value: \"/var/lib/kubelet\"\n          - name: AGENT_VERSION\n            value: \"v0.0.676\"\n          - name: IGNORERULEBINDINGS\n            value: \"true\"\n        securityContext:\n          runAsUser: 0\n          privileged: false\n          capabilities:\n            add:\n              - SYS_ADMIN\n              - SYS_PTRACE\n              - NET_ADMIN\n              - SYSLOG\n              - SYS_RESOURCE\n              - IPC_LOCK\n              - NET_RAW\n          seLinuxOptions:\n            type: \"{{ .SELinuxType }}\"\n        volumeMounts:\n          \n          - mountPath: /host\n            name: host\n            readOnly: true\n          - mountPath: /var/lib/kubelet\n            name: kubeletdir\n          - mountPath: /run\n            name: run\n          - mountPath: /var\n            name: var\n            readOnly: true\n          - mountPath: /lib/modules\n            name: modules\n            readOnly: true\n          - mountPath: /sys/kernel/debug\n            name: debugfs\n          - mountPath: /sys/fs/cgroup\n            name: cgroup\n            readOnly: true\n          - mountPath: /sys/fs/bpf\n            name: bpffs\n          - mountPath: /data\n            name: data\n          - mountPath: /profiles\n            name: profiles\n          - mountPath: /boot\n            name: boot\n            readOnly: true\n          - name: cloud-secret\n            mountPath: /etc/credentials\n            readOnly: true\n          - name: ks-cloud-config\n            mountPath: /etc/config/clusterData.json\n            readOnly: true\n            subPath: \"clusterData.json\"\n          - name: config\n            mountPath: /etc/config/config.json\n            readOnly: true\n            subPath: \"config.json\"\n      nodeSelector:\n        kubernetes.io/os: linux\n      {{- if not .IsDefaultGroup }}\n        {{ .NodeGroupLabelKey }}: \"{{ .NodeGroupLabel }}\"\n      {{- end }}\n      affinity:\n      {{- if .IsDefaultGroup }}\n        nodeAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            nodeSelectorTerms:\n            - matchExpressions:\n              - key: {{ .NodeGroupLabelKey }}\n                operator: DoesNotExist\n      {{- else }}\n      \n        nodeAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            nodeSelectorTerms:\n            - matchExpressions:\n              - key: kubernetes.io/os\n                operator: In\n                values:\n                - linux\n      {{- end }}\n      tolerations:\n"
+      daemonset-template.yaml: "apiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  name: \"{{ .Name }}\"\n  namespace: kubescape\n  annotations:\n    \n  labels:\n    helm.sh/chart: kubescape-operator-1.44.0\n    app.kubernetes.io/name: kubescape-operator\n    app.kubernetes.io/instance: RELEASE-NAME\n    app.kubernetes.io/component: node-agent\n    app.kubernetes.io/version: \"1.44.0\"\n    app.kubernetes.io/managed-by: Helm\n    app.kubernetes.io/part-of: kubescape\n    app: node-agent\n    tier: ks-control-plane\n    kubescape.io/ignore: \"true\"\n    kubescape.io/tier: \"core\"\n    kubescape.io/managed-by: operator-autoscaler\n    kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\nspec:\n  updateStrategy:\n    type: RollingUpdate\n    rollingUpdate:\n      maxSurge: 0\n      maxUnavailable: 1\n  selector:\n    matchLabels:\n      app.kubernetes.io/name: kubescape-operator\n      app.kubernetes.io/instance: RELEASE-NAME\n      app.kubernetes.io/component: node-agent\n      kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\n  template:\n    metadata:\n      annotations:\n        \n        checksum/node-agent-config: 3a968347e0ac1eb921b3322aa80a155f1f08931c89fd62fc56c0d2fae4ad5102\n        checksum/cloud-secret: 435193bc039d949c849ba4b141adeb4836e4d0fdcc4bf0b9588d0e36de86c424\n        checksum/cloud-config: 647220e45fe9b71261b153cab1778b0e9af6b5588bca55320606c7279c32b578\n      labels:\n        helm.sh/chart: kubescape-operator-1.44.0\n        app.kubernetes.io/name: kubescape-operator\n        app.kubernetes.io/instance: RELEASE-NAME\n        app.kubernetes.io/component: node-agent\n        app.kubernetes.io/version: \"1.44.0\"\n        app.kubernetes.io/managed-by: Helm\n        app.kubernetes.io/part-of: kubescape\n        app: node-agent\n        tier: ks-control-plane\n        kubescape.io/ignore: \"true\"\n        kubescape.io/tier: \"core\"\n        kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\n    spec:\n      securityContext:\n        appArmorProfile:\n          type: Unconfined\n      imagePullSecrets:\n      - name: \"armosec-readonly\"\n      priorityClassName: kubescape-critical\n      serviceAccountName: node-agent\n      automountServiceAccountToken: true\n      hostPID: true\n      volumes:\n      \n      - hostPath:\n          path: /\n        name: host\n      - hostPath:\n          path: /var/lib/kubelet\n        name: kubeletdir\n      - hostPath:\n          path: /run\n        name: run\n      - hostPath:\n          path: /var\n        name: var\n      - hostPath:\n          path: /sys/fs/cgroup\n        name: cgroup\n      - hostPath:\n          path: /lib/modules\n        name: modules\n      - hostPath:\n          path: /sys/fs/bpf\n        name: bpffs\n      - hostPath:\n          path: /sys/kernel/debug\n        name: debugfs\n      - hostPath:\n          path: /boot\n        name: boot\n      - emptyDir: null\n        name: data\n      - emptyDir: null\n        name: profiles\n      - hostPath:\n          path: /\n          type: Directory\n        name: host-filesystem\n      - name: cloud-secret\n        secret:\n          secretName: cloud-secret\n      - name: ks-cloud-config\n        configMap:\n          name: ks-cloud-config\n          items:\n            - key: \"clusterData\"\n              path: \"clusterData.json\"\n      - name: config\n        configMap:\n          name: node-agent\n          items:\n            - key: \"config.json\"\n              path: \"config.json\"\n      containers:\n      \n      - name: node-agent\n        image: \"quay.io/armosec/node-agent:v0.0.695\"\n        imagePullPolicy: IfNotPresent\n        livenessProbe:\n          httpGet:\n            path: /livez\n            port: 7888\n          periodSeconds: 3\n        readinessProbe:\n          httpGet:\n            path: /readyz\n            port: 7888\n          periodSeconds: 3\n        startupProbe:\n          httpGet:\n            path: /readyz\n            port: 7888\n          periodSeconds: 10\n          failureThreshold: 30\n          timeoutSeconds: 1\n        resources:\n          \n          requests:\n            cpu: \"{{ .Resources.Requests.CPU }}\"\n            memory: \"{{ .Resources.Requests.Memory }}\"\n          limits:\n            cpu: \"{{ .Resources.Limits.CPU }}\"\n            memory: \"{{ .Resources.Limits.Memory }}\"\n        env:\n          \n          - name: GOMEMLIMIT\n            value: \"{{ .GoMemLimit }}\"\n          - name: HOST_ROOT\n            value: \"/host\"\n          - name: KS_LOGGER_LEVEL\n            value: \"info\"\n          - name: KS_LOGGER_NAME\n            value: \"zap\"\n          - name: NODE_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: spec.nodeName\n          - name: POD_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: metadata.name\n          - name: NAMESPACE_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: metadata.namespace\n          - name: CPU_LIMIT_MILLIS\n            valueFrom:\n              resourceFieldRef:\n                resource: limits.cpu\n                divisor: \"1m\"\n          - name: KUBELET_ROOT\n            value: \"/var/lib/kubelet\"\n          - name: AGENT_VERSION\n            value: \"v0.0.695\"\n          - name: IGNORERULEBINDINGS\n            value: \"true\"\n        securityContext:\n          runAsUser: 0\n          privileged: false\n          capabilities:\n            add:\n              - SYS_ADMIN\n              - SYS_PTRACE\n              - NET_ADMIN\n              - SYSLOG\n              - SYS_RESOURCE\n              - IPC_LOCK\n              - NET_RAW\n          seLinuxOptions:\n            type: \"{{ .SELinuxType }}\"\n        volumeMounts:\n          \n          - mountPath: /host\n            name: host\n            readOnly: true\n          - mountPath: /var/lib/kubelet\n            name: kubeletdir\n          - mountPath: /run\n            name: run\n          - mountPath: /var\n            name: var\n            readOnly: true\n          - mountPath: /lib/modules\n            name: modules\n            readOnly: true\n          - mountPath: /sys/kernel/debug\n            name: debugfs\n          - mountPath: /sys/fs/cgroup\n            name: cgroup\n            readOnly: true\n          - mountPath: /sys/fs/bpf\n            name: bpffs\n          - mountPath: /data\n            name: data\n          - mountPath: /profiles\n            name: profiles\n          - mountPath: /boot\n            name: boot\n            readOnly: true\n          - name: cloud-secret\n            mountPath: /etc/credentials\n            readOnly: true\n          - name: ks-cloud-config\n            mountPath: /etc/config/clusterData.json\n            readOnly: true\n            subPath: \"clusterData.json\"\n          - name: config\n            mountPath: /etc/config/config.json\n            readOnly: true\n            subPath: \"config.json\"\n      nodeSelector:\n        kubernetes.io/os: linux\n      {{- if not .IsDefaultGroup }}\n        {{ .NodeGroupLabelKey }}: \"{{ .NodeGroupLabel }}\"\n      {{- end }}\n      affinity:\n      {{- if .IsDefaultGroup }}\n        nodeAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            nodeSelectorTerms:\n            - matchExpressions:\n              - key: {{ .NodeGroupLabelKey }}\n                operator: DoesNotExist\n      {{- else }}\n      \n        nodeAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            nodeSelectorTerms:\n            - matchExpressions:\n              - key: kubernetes.io/os\n                operator: In\n                values:\n                - linux\n      {{- end }}\n      tolerations:\n"
     kind: ConfigMap
     metadata:
       annotations: null
@@ -909,8 +909,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -932,8 +932,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-admission-webhook-ca
@@ -955,8 +955,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-admission-webhook-tls
@@ -974,8 +974,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-admission-webhook
@@ -1001,8 +1001,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-admission-webhook
@@ -1060,8 +1060,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -1206,8 +1206,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -1228,6 +1228,7 @@ minimal capabilities:
           "namespace": "kubescape",
           "triggersecurityframework": true,
           "podScanGuardTime": "1h",
+          "containerProfileRescanInterval": "1h",
           "excludeJsonPaths":null,
           "rulesUpdateConfig": {
             "Enabled": true,
@@ -1270,8 +1271,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -1289,8 +1290,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -1316,7 +1317,7 @@ minimal capabilities:
             checksum/cloud-config: 647220e45fe9b71261b153cab1778b0e9af6b5588bca55320606c7279c32b578
             checksum/cloud-secret: 435193bc039d949c849ba4b141adeb4836e4d0fdcc4bf0b9588d0e36de86c424
             checksum/matching-rules-config: c81857b415602f6b161db3199a16461c5acd8ba44ec7572189441f4f294a3614
-            checksum/operator-config: 6254480453bef19453d3138f00320f6f900878bf93aa79eb01c51e813f55d284
+            checksum/operator-config: 5b6aee1742a2d899be91b53f0549980976558420e6ac9ae73b114011b9a7dd69
           labels:
             app: operator
             app.kubernetes.io/component: operator
@@ -1324,8 +1325,8 @@ minimal capabilities:
             app.kubernetes.io/managed-by: Helm
             app.kubernetes.io/name: kubescape-operator
             app.kubernetes.io/part-of: kubescape
-            app.kubernetes.io/version: 1.43.0
-            helm.sh/chart: kubescape-operator-1.43.0
+            app.kubernetes.io/version: 1.44.0
+            helm.sh/chart: kubescape-operator-1.44.0
             kubescape.io/ignore: "true"
             kubescape.io/tier: core
             tier: ks-control-plane
@@ -1349,14 +1350,14 @@ minimal capabilities:
                     fieldRef:
                       fieldPath: spec.nodeName
                 - name: HELM_RELEASE
-                  value: kubescape-operator-1.43.0
+                  value: kubescape-operator-1.44.0
                 - name: GOMEMLIMIT
                   value: 240MiB
                 - name: KS_LOGGER_LEVEL
                   value: info
                 - name: KS_LOGGER_NAME
                   value: zap
-              image: quay.io/kubescape/operator:v0.2.307
+              image: quay.io/kubescape/operator:v0.2.342
               imagePullPolicy: IfNotPresent
               livenessProbe:
                 httpGet:
@@ -1561,8 +1562,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -1658,8 +1659,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -1755,8 +1756,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -1774,8 +1775,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -1837,8 +1838,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -1863,8 +1864,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -1892,8 +1893,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -2731,6 +2732,8 @@ minimal capabilities:
                                         - required:
                                             - destClass
                                         - required:
+                                            - headers
+                                        - required:
                                             - host
                                         - properties:
                                             llm:
@@ -2754,11 +2757,34 @@ minimal capabilities:
                                                     - server
                                           required:
                                             - mcp
+                                        - required:
+                                            - method
+                                        - required:
+                                            - path
                                       properties:
                                         destClass:
                                           items:
                                             minLength: 1
                                             type: string
+                                          minItems: 1
+                                          type: array
+                                        headers:
+                                          items:
+                                            properties:
+                                              name:
+                                                minLength: 1
+                                                pattern: ^[!#$%&'*+.^_`|~0-9A-Za-z-]+$
+                                                type: string
+                                              value:
+                                                items:
+                                                  minLength: 1
+                                                  type: string
+                                                minItems: 1
+                                                type: array
+                                            required:
+                                              - name
+                                              - value
+                                            type: object
                                           minItems: 1
                                           type: array
                                         host:
@@ -2812,9 +2838,16 @@ minimal capabilities:
                                         method:
                                           items:
                                             minLength: 1
+                                            pattern: ^[A-Z]+(-[A-Z]+)*$
                                             type: string
                                           minItems: 1
-                                          not: {}
+                                          type: array
+                                        path:
+                                          items:
+                                            minLength: 1
+                                            pattern: ^/[^?#%\\\x00-\x1f\x7f]*$
+                                            type: string
+                                          minItems: 1
                                           type: array
                                       type: object
                                   required:
@@ -2837,6 +2870,8 @@ minimal capabilities:
                                 anyOf:
                                   - required:
                                       - destClass
+                                  - required:
+                                      - headers
                                   - required:
                                       - host
                                   - properties:
@@ -2861,11 +2896,34 @@ minimal capabilities:
                                               - server
                                     required:
                                       - mcp
+                                  - required:
+                                      - method
+                                  - required:
+                                      - path
                                 properties:
                                   destClass:
                                     items:
                                       minLength: 1
                                       type: string
+                                    minItems: 1
+                                    type: array
+                                  headers:
+                                    items:
+                                      properties:
+                                        name:
+                                          minLength: 1
+                                          pattern: ^[!#$%&'*+.^_`|~0-9A-Za-z-]+$
+                                          type: string
+                                        value:
+                                          items:
+                                            minLength: 1
+                                            type: string
+                                          minItems: 1
+                                          type: array
+                                      required:
+                                        - name
+                                        - value
+                                      type: object
                                     minItems: 1
                                     type: array
                                   host:
@@ -2919,9 +2977,16 @@ minimal capabilities:
                                   method:
                                     items:
                                       minLength: 1
+                                      pattern: ^[A-Z]+(-[A-Z]+)*$
                                       type: string
                                     minItems: 1
-                                    not: {}
+                                    type: array
+                                  path:
+                                    items:
+                                      minLength: 1
+                                      pattern: ^/[^?#%\\\x00-\x1f\x7f]*$
+                                      type: string
+                                    minItems: 1
                                     type: array
                                 type: object
                             required:
@@ -5130,6 +5195,8 @@ minimal capabilities:
                                         - required:
                                             - destClass
                                         - required:
+                                            - headers
+                                        - required:
                                             - host
                                         - properties:
                                             llm:
@@ -5153,11 +5220,34 @@ minimal capabilities:
                                                     - server
                                           required:
                                             - mcp
+                                        - required:
+                                            - method
+                                        - required:
+                                            - path
                                       properties:
                                         destClass:
                                           items:
                                             minLength: 1
                                             type: string
+                                          minItems: 1
+                                          type: array
+                                        headers:
+                                          items:
+                                            properties:
+                                              name:
+                                                minLength: 1
+                                                pattern: ^[!#$%&'*+.^_`|~0-9A-Za-z-]+$
+                                                type: string
+                                              value:
+                                                items:
+                                                  minLength: 1
+                                                  type: string
+                                                minItems: 1
+                                                type: array
+                                            required:
+                                              - name
+                                              - value
+                                            type: object
                                           minItems: 1
                                           type: array
                                         host:
@@ -5211,9 +5301,16 @@ minimal capabilities:
                                         method:
                                           items:
                                             minLength: 1
+                                            pattern: ^[A-Z]+(-[A-Z]+)*$
                                             type: string
                                           minItems: 1
-                                          not: {}
+                                          type: array
+                                        path:
+                                          items:
+                                            minLength: 1
+                                            pattern: ^/[^?#%\\\x00-\x1f\x7f]*$
+                                            type: string
+                                          minItems: 1
                                           type: array
                                       type: object
                                   required:
@@ -5236,6 +5333,8 @@ minimal capabilities:
                                 anyOf:
                                   - required:
                                       - destClass
+                                  - required:
+                                      - headers
                                   - required:
                                       - host
                                   - properties:
@@ -5260,11 +5359,34 @@ minimal capabilities:
                                               - server
                                     required:
                                       - mcp
+                                  - required:
+                                      - method
+                                  - required:
+                                      - path
                                 properties:
                                   destClass:
                                     items:
                                       minLength: 1
                                       type: string
+                                    minItems: 1
+                                    type: array
+                                  headers:
+                                    items:
+                                      properties:
+                                        name:
+                                          minLength: 1
+                                          pattern: ^[!#$%&'*+.^_`|~0-9A-Za-z-]+$
+                                          type: string
+                                        value:
+                                          items:
+                                            minLength: 1
+                                            type: string
+                                          minItems: 1
+                                          type: array
+                                      required:
+                                        - name
+                                        - value
+                                      type: object
                                     minItems: 1
                                     type: array
                                   host:
@@ -5318,9 +5440,16 @@ minimal capabilities:
                                   method:
                                     items:
                                       minLength: 1
+                                      pattern: ^[A-Z]+(-[A-Z]+)*$
                                       type: string
                                     minItems: 1
-                                    not: {}
+                                    type: array
+                                  path:
+                                    items:
+                                      minLength: 1
+                                      pattern: ^/[^?#%\\\x00-\x1f\x7f]*$
+                                      type: string
+                                    minItems: 1
                                     type: array
                                 type: object
                             required:
@@ -6877,6 +7006,22 @@ minimal capabilities:
                           format: int64
                           minimum: 0
                           type: integer
+                        failOpenWindows:
+                          items:
+                            properties:
+                              closedAt:
+                                format: date-time
+                                maxLength: 64
+                                type: string
+                              openedAt:
+                                format: date-time
+                                maxLength: 64
+                                type: string
+                            required:
+                              - openedAt
+                            type: object
+                          maxItems: 8
+                          type: array
                         gate:
                           enum:
                             - redirecting
@@ -7000,8 +7145,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: storage-tls-ca
@@ -7023,8 +7168,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: storage-tls
@@ -7041,8 +7186,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: seccompprofiles.kubescape.io
@@ -7369,8 +7514,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: rapid7-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0-private.rc1
-        helm.sh/chart: rapid7-operator-1.43.0-private.rc1
+        app.kubernetes.io/version: 1.44.0-private.rc1
+        helm.sh/chart: rapid7-operator-1.44.0-private.rc1
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete
@@ -7393,8 +7538,8 @@ minimal capabilities:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: rapid7-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0-private.rc1
-        helm.sh/chart: rapid7-operator-1.43.0-private.rc1
+        app.kubernetes.io/version: 1.44.0-private.rc1
+        helm.sh/chart: rapid7-operator-1.44.0-private.rc1
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete
@@ -7409,7 +7554,7 @@ minimal capabilities:
 synchronizer enabled when server is configured:
   1: |
     raw: |
-      Thank you for installing kubescape-operator version 1.43.0.
+      Thank you for installing kubescape-operator version 1.44.0.
 
 
 
@@ -7434,8 +7579,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/infra: credentials
         tier: ks-control-plane
@@ -7481,8 +7626,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/infra: config
         kubescape.io/tier: core
@@ -7511,8 +7656,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -7533,8 +7678,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -7554,8 +7699,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-critical
@@ -7941,8 +8086,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent
@@ -8095,8 +8240,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent
@@ -8187,8 +8332,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -8206,8 +8351,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-hostdata-gc
@@ -8240,8 +8385,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-hostdata-gc
@@ -8266,8 +8411,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent
@@ -8294,8 +8439,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent
@@ -8303,7 +8448,7 @@ synchronizer enabled when server is configured:
   24: |
     apiVersion: v1
     data:
-      daemonset-template.yaml: "apiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  name: \"{{ .Name }}\"\n  namespace: kubescape\n  annotations:\n    \n  labels:\n    helm.sh/chart: kubescape-operator-1.43.0\n    app.kubernetes.io/name: kubescape-operator\n    app.kubernetes.io/instance: RELEASE-NAME\n    app.kubernetes.io/component: node-agent\n    app.kubernetes.io/version: \"1.43.0\"\n    app.kubernetes.io/managed-by: Helm\n    app.kubernetes.io/part-of: kubescape\n    app: node-agent\n    tier: ks-control-plane\n    kubescape.io/ignore: \"true\"\n    kubescape.io/tier: \"core\"\n    kubescape.io/managed-by: operator-autoscaler\n    kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\nspec:\n  updateStrategy:\n    type: RollingUpdate\n    rollingUpdate:\n      maxSurge: 0\n      maxUnavailable: 1\n  selector:\n    matchLabels:\n      app.kubernetes.io/name: kubescape-operator\n      app.kubernetes.io/instance: RELEASE-NAME\n      app.kubernetes.io/component: node-agent\n      kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\n  template:\n    metadata:\n      annotations:\n        \n        checksum/node-agent-config: ea39365fa04b9f374702e7ac32bc499fd5fc16fea383efc07f8b44427142480d\n        checksum/cloud-secret: 435193bc039d949c849ba4b141adeb4836e4d0fdcc4bf0b9588d0e36de86c424\n        checksum/cloud-config: 184eb6cd10a819701abb595544fece2c2e888e6e0b59ec85e3af4a253584392d\n      labels:\n        helm.sh/chart: kubescape-operator-1.43.0\n        app.kubernetes.io/name: kubescape-operator\n        app.kubernetes.io/instance: RELEASE-NAME\n        app.kubernetes.io/component: node-agent\n        app.kubernetes.io/version: \"1.43.0\"\n        app.kubernetes.io/managed-by: Helm\n        app.kubernetes.io/part-of: kubescape\n        app: node-agent\n        tier: ks-control-plane\n        kubescape.io/ignore: \"true\"\n        kubescape.io/tier: \"core\"\n        kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\n    spec:\n      securityContext:\n        appArmorProfile:\n          type: Unconfined\n      imagePullSecrets:\n      - name: \"armosec-readonly\"\n      priorityClassName: kubescape-critical\n      serviceAccountName: node-agent\n      automountServiceAccountToken: true\n      hostPID: true\n      volumes:\n      \n      - hostPath:\n          path: /\n        name: host\n      - hostPath:\n          path: /var/lib/kubelet\n        name: kubeletdir\n      - hostPath:\n          path: /run\n        name: run\n      - hostPath:\n          path: /var\n        name: var\n      - hostPath:\n          path: /sys/fs/cgroup\n        name: cgroup\n      - hostPath:\n          path: /lib/modules\n        name: modules\n      - hostPath:\n          path: /sys/fs/bpf\n        name: bpffs\n      - hostPath:\n          path: /sys/kernel/debug\n        name: debugfs\n      - hostPath:\n          path: /boot\n        name: boot\n      - emptyDir: null\n        name: data\n      - emptyDir: null\n        name: profiles\n      - hostPath:\n          path: /\n          type: Directory\n        name: host-filesystem\n      - name: cloud-secret\n        secret:\n          secretName: cloud-secret\n      - name: ks-cloud-config\n        configMap:\n          name: ks-cloud-config\n          items:\n            - key: \"clusterData\"\n              path: \"clusterData.json\"\n      - name: config\n        configMap:\n          name: node-agent\n          items:\n            - key: \"config.json\"\n              path: \"config.json\"\n      containers:\n      \n      - name: node-agent\n        image: \"quay.io/armosec/node-agent:v0.0.676\"\n        imagePullPolicy: IfNotPresent\n        livenessProbe:\n          httpGet:\n            path: /livez\n            port: 7888\n          periodSeconds: 3\n        readinessProbe:\n          httpGet:\n            path: /readyz\n            port: 7888\n          periodSeconds: 3\n        startupProbe:\n          httpGet:\n            path: /readyz\n            port: 7888\n          periodSeconds: 10\n          failureThreshold: 30\n          timeoutSeconds: 1\n        resources:\n          \n          requests:\n            cpu: \"{{ .Resources.Requests.CPU }}\"\n            memory: \"{{ .Resources.Requests.Memory }}\"\n          limits:\n            cpu: \"{{ .Resources.Limits.CPU }}\"\n            memory: \"{{ .Resources.Limits.Memory }}\"\n        env:\n          \n          - name: GOMEMLIMIT\n            value: \"{{ .GoMemLimit }}\"\n          - name: HOST_ROOT\n            value: \"/host\"\n          - name: KS_LOGGER_LEVEL\n            value: \"info\"\n          - name: KS_LOGGER_NAME\n            value: \"zap\"\n          - name: NODE_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: spec.nodeName\n          - name: POD_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: metadata.name\n          - name: NAMESPACE_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: metadata.namespace\n          - name: CPU_LIMIT_MILLIS\n            valueFrom:\n              resourceFieldRef:\n                resource: limits.cpu\n                divisor: \"1m\"\n          - name: KUBELET_ROOT\n            value: \"/var/lib/kubelet\"\n          - name: AGENT_VERSION\n            value: \"v0.0.676\"\n          - name: API_URL\n            value: \"https://api.armosec.io\"\n          - name: IGNORERULEBINDINGS\n            value: \"true\"\n        securityContext:\n          runAsUser: 0\n          privileged: false\n          capabilities:\n            add:\n              - SYS_ADMIN\n              - SYS_PTRACE\n              - NET_ADMIN\n              - SYSLOG\n              - SYS_RESOURCE\n              - IPC_LOCK\n              - NET_RAW\n          seLinuxOptions:\n            type: \"{{ .SELinuxType }}\"\n        volumeMounts:\n          \n          - mountPath: /host\n            name: host\n            readOnly: true\n          - mountPath: /var/lib/kubelet\n            name: kubeletdir\n          - mountPath: /run\n            name: run\n          - mountPath: /var\n            name: var\n            readOnly: true\n          - mountPath: /lib/modules\n            name: modules\n            readOnly: true\n          - mountPath: /sys/kernel/debug\n            name: debugfs\n          - mountPath: /sys/fs/cgroup\n            name: cgroup\n            readOnly: true\n          - mountPath: /sys/fs/bpf\n            name: bpffs\n          - mountPath: /data\n            name: data\n          - mountPath: /profiles\n            name: profiles\n          - mountPath: /boot\n            name: boot\n            readOnly: true\n          - name: cloud-secret\n            mountPath: /etc/credentials\n            readOnly: true\n          - name: ks-cloud-config\n            mountPath: /etc/config/clusterData.json\n            readOnly: true\n            subPath: \"clusterData.json\"\n          - name: config\n            mountPath: /etc/config/config.json\n            readOnly: true\n            subPath: \"config.json\"\n      nodeSelector:\n        kubernetes.io/os: linux\n      {{- if not .IsDefaultGroup }}\n        {{ .NodeGroupLabelKey }}: \"{{ .NodeGroupLabel }}\"\n      {{- end }}\n      affinity:\n      {{- if .IsDefaultGroup }}\n        nodeAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            nodeSelectorTerms:\n            - matchExpressions:\n              - key: {{ .NodeGroupLabelKey }}\n                operator: DoesNotExist\n      {{- else }}\n      \n        nodeAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            nodeSelectorTerms:\n            - matchExpressions:\n              - key: kubernetes.io/os\n                operator: In\n                values:\n                - linux\n      {{- end }}\n      tolerations:\n"
+      daemonset-template.yaml: "apiVersion: apps/v1\nkind: DaemonSet\nmetadata:\n  name: \"{{ .Name }}\"\n  namespace: kubescape\n  annotations:\n    \n  labels:\n    helm.sh/chart: kubescape-operator-1.44.0\n    app.kubernetes.io/name: kubescape-operator\n    app.kubernetes.io/instance: RELEASE-NAME\n    app.kubernetes.io/component: node-agent\n    app.kubernetes.io/version: \"1.44.0\"\n    app.kubernetes.io/managed-by: Helm\n    app.kubernetes.io/part-of: kubescape\n    app: node-agent\n    tier: ks-control-plane\n    kubescape.io/ignore: \"true\"\n    kubescape.io/tier: \"core\"\n    kubescape.io/managed-by: operator-autoscaler\n    kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\nspec:\n  updateStrategy:\n    type: RollingUpdate\n    rollingUpdate:\n      maxSurge: 0\n      maxUnavailable: 1\n  selector:\n    matchLabels:\n      app.kubernetes.io/name: kubescape-operator\n      app.kubernetes.io/instance: RELEASE-NAME\n      app.kubernetes.io/component: node-agent\n      kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\n  template:\n    metadata:\n      annotations:\n        \n        checksum/node-agent-config: ea39365fa04b9f374702e7ac32bc499fd5fc16fea383efc07f8b44427142480d\n        checksum/cloud-secret: 435193bc039d949c849ba4b141adeb4836e4d0fdcc4bf0b9588d0e36de86c424\n        checksum/cloud-config: 184eb6cd10a819701abb595544fece2c2e888e6e0b59ec85e3af4a253584392d\n      labels:\n        helm.sh/chart: kubescape-operator-1.44.0\n        app.kubernetes.io/name: kubescape-operator\n        app.kubernetes.io/instance: RELEASE-NAME\n        app.kubernetes.io/component: node-agent\n        app.kubernetes.io/version: \"1.44.0\"\n        app.kubernetes.io/managed-by: Helm\n        app.kubernetes.io/part-of: kubescape\n        app: node-agent\n        tier: ks-control-plane\n        kubescape.io/ignore: \"true\"\n        kubescape.io/tier: \"core\"\n        kubescape.io/node-group: \"{{ .NodeGroupLabel }}\"\n    spec:\n      securityContext:\n        appArmorProfile:\n          type: Unconfined\n      imagePullSecrets:\n      - name: \"armosec-readonly\"\n      priorityClassName: kubescape-critical\n      serviceAccountName: node-agent\n      automountServiceAccountToken: true\n      hostPID: true\n      volumes:\n      \n      - hostPath:\n          path: /\n        name: host\n      - hostPath:\n          path: /var/lib/kubelet\n        name: kubeletdir\n      - hostPath:\n          path: /run\n        name: run\n      - hostPath:\n          path: /var\n        name: var\n      - hostPath:\n          path: /sys/fs/cgroup\n        name: cgroup\n      - hostPath:\n          path: /lib/modules\n        name: modules\n      - hostPath:\n          path: /sys/fs/bpf\n        name: bpffs\n      - hostPath:\n          path: /sys/kernel/debug\n        name: debugfs\n      - hostPath:\n          path: /boot\n        name: boot\n      - emptyDir: null\n        name: data\n      - emptyDir: null\n        name: profiles\n      - hostPath:\n          path: /\n          type: Directory\n        name: host-filesystem\n      - name: cloud-secret\n        secret:\n          secretName: cloud-secret\n      - name: ks-cloud-config\n        configMap:\n          name: ks-cloud-config\n          items:\n            - key: \"clusterData\"\n              path: \"clusterData.json\"\n      - name: config\n        configMap:\n          name: node-agent\n          items:\n            - key: \"config.json\"\n              path: \"config.json\"\n      containers:\n      \n      - name: node-agent\n        image: \"quay.io/armosec/node-agent:v0.0.695\"\n        imagePullPolicy: IfNotPresent\n        livenessProbe:\n          httpGet:\n            path: /livez\n            port: 7888\n          periodSeconds: 3\n        readinessProbe:\n          httpGet:\n            path: /readyz\n            port: 7888\n          periodSeconds: 3\n        startupProbe:\n          httpGet:\n            path: /readyz\n            port: 7888\n          periodSeconds: 10\n          failureThreshold: 30\n          timeoutSeconds: 1\n        resources:\n          \n          requests:\n            cpu: \"{{ .Resources.Requests.CPU }}\"\n            memory: \"{{ .Resources.Requests.Memory }}\"\n          limits:\n            cpu: \"{{ .Resources.Limits.CPU }}\"\n            memory: \"{{ .Resources.Limits.Memory }}\"\n        env:\n          \n          - name: GOMEMLIMIT\n            value: \"{{ .GoMemLimit }}\"\n          - name: HOST_ROOT\n            value: \"/host\"\n          - name: KS_LOGGER_LEVEL\n            value: \"info\"\n          - name: KS_LOGGER_NAME\n            value: \"zap\"\n          - name: NODE_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: spec.nodeName\n          - name: POD_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: metadata.name\n          - name: NAMESPACE_NAME\n            valueFrom:\n              fieldRef:\n                fieldPath: metadata.namespace\n          - name: CPU_LIMIT_MILLIS\n            valueFrom:\n              resourceFieldRef:\n                resource: limits.cpu\n                divisor: \"1m\"\n          - name: KUBELET_ROOT\n            value: \"/var/lib/kubelet\"\n          - name: AGENT_VERSION\n            value: \"v0.0.695\"\n          - name: API_URL\n            value: \"https://api.armosec.io\"\n          - name: IGNORERULEBINDINGS\n            value: \"true\"\n        securityContext:\n          runAsUser: 0\n          privileged: false\n          capabilities:\n            add:\n              - SYS_ADMIN\n              - SYS_PTRACE\n              - NET_ADMIN\n              - SYSLOG\n              - SYS_RESOURCE\n              - IPC_LOCK\n              - NET_RAW\n          seLinuxOptions:\n            type: \"{{ .SELinuxType }}\"\n        volumeMounts:\n          \n          - mountPath: /host\n            name: host\n            readOnly: true\n          - mountPath: /var/lib/kubelet\n            name: kubeletdir\n          - mountPath: /run\n            name: run\n          - mountPath: /var\n            name: var\n            readOnly: true\n          - mountPath: /lib/modules\n            name: modules\n            readOnly: true\n          - mountPath: /sys/kernel/debug\n            name: debugfs\n          - mountPath: /sys/fs/cgroup\n            name: cgroup\n            readOnly: true\n          - mountPath: /sys/fs/bpf\n            name: bpffs\n          - mountPath: /data\n            name: data\n          - mountPath: /profiles\n            name: profiles\n          - mountPath: /boot\n            name: boot\n            readOnly: true\n          - name: cloud-secret\n            mountPath: /etc/credentials\n            readOnly: true\n          - name: ks-cloud-config\n            mountPath: /etc/config/clusterData.json\n            readOnly: true\n            subPath: \"clusterData.json\"\n          - name: config\n            mountPath: /etc/config/config.json\n            readOnly: true\n            subPath: \"config.json\"\n      nodeSelector:\n        kubernetes.io/os: linux\n      {{- if not .IsDefaultGroup }}\n        {{ .NodeGroupLabelKey }}: \"{{ .NodeGroupLabel }}\"\n      {{- end }}\n      affinity:\n      {{- if .IsDefaultGroup }}\n        nodeAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            nodeSelectorTerms:\n            - matchExpressions:\n              - key: {{ .NodeGroupLabelKey }}\n                operator: DoesNotExist\n      {{- else }}\n      \n        nodeAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            nodeSelectorTerms:\n            - matchExpressions:\n              - key: kubernetes.io/os\n                operator: In\n                values:\n                - linux\n      {{- end }}\n      tolerations:\n"
     kind: ConfigMap
     metadata:
       annotations: null
@@ -8314,8 +8459,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -8337,8 +8482,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-admission-webhook-ca
@@ -8360,8 +8505,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-admission-webhook-tls
@@ -8379,8 +8524,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-admission-webhook
@@ -8406,8 +8551,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: kubescape-admission-webhook
@@ -8465,8 +8610,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -8611,8 +8756,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -8633,6 +8778,7 @@ synchronizer enabled when server is configured:
           "namespace": "kubescape",
           "triggersecurityframework": true,
           "podScanGuardTime": "1h",
+          "containerProfileRescanInterval": "1h",
           "excludeJsonPaths":null,
           "rulesUpdateConfig": {
             "Enabled": true,
@@ -8676,8 +8822,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -8695,8 +8841,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -8722,7 +8868,7 @@ synchronizer enabled when server is configured:
             checksum/cloud-config: 184eb6cd10a819701abb595544fece2c2e888e6e0b59ec85e3af4a253584392d
             checksum/cloud-secret: 435193bc039d949c849ba4b141adeb4836e4d0fdcc4bf0b9588d0e36de86c424
             checksum/matching-rules-config: c81857b415602f6b161db3199a16461c5acd8ba44ec7572189441f4f294a3614
-            checksum/operator-config: 5e00b880e839a0faa3cf99705b86f93be2580b41c5ea8952c5d23a82b93a7f66
+            checksum/operator-config: 482dbb3a01c1878a4d7ecc508156b8209794921314f6fbee78522dda61b7d45e
           labels:
             app: operator
             app.kubernetes.io/component: operator
@@ -8730,8 +8876,8 @@ synchronizer enabled when server is configured:
             app.kubernetes.io/managed-by: Helm
             app.kubernetes.io/name: kubescape-operator
             app.kubernetes.io/part-of: kubescape
-            app.kubernetes.io/version: 1.43.0
-            helm.sh/chart: kubescape-operator-1.43.0
+            app.kubernetes.io/version: 1.44.0
+            helm.sh/chart: kubescape-operator-1.44.0
             kubescape.io/ignore: "true"
             kubescape.io/tier: core
             tier: ks-control-plane
@@ -8755,14 +8901,14 @@ synchronizer enabled when server is configured:
                     fieldRef:
                       fieldPath: spec.nodeName
                 - name: HELM_RELEASE
-                  value: kubescape-operator-1.43.0
+                  value: kubescape-operator-1.44.0
                 - name: GOMEMLIMIT
                   value: 240MiB
                 - name: KS_LOGGER_LEVEL
                   value: info
                 - name: KS_LOGGER_NAME
                   value: zap
-              image: quay.io/kubescape/operator:v0.2.307
+              image: quay.io/kubescape/operator:v0.2.342
               imagePullPolicy: IfNotPresent
               livenessProbe:
                 httpGet:
@@ -8967,8 +9113,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -9064,8 +9210,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -9161,8 +9307,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -9180,8 +9326,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -9243,8 +9389,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -9269,8 +9415,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -9298,8 +9444,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: operator
@@ -10137,6 +10283,8 @@ synchronizer enabled when server is configured:
                                         - required:
                                             - destClass
                                         - required:
+                                            - headers
+                                        - required:
                                             - host
                                         - properties:
                                             llm:
@@ -10160,11 +10308,34 @@ synchronizer enabled when server is configured:
                                                     - server
                                           required:
                                             - mcp
+                                        - required:
+                                            - method
+                                        - required:
+                                            - path
                                       properties:
                                         destClass:
                                           items:
                                             minLength: 1
                                             type: string
+                                          minItems: 1
+                                          type: array
+                                        headers:
+                                          items:
+                                            properties:
+                                              name:
+                                                minLength: 1
+                                                pattern: ^[!#$%&'*+.^_`|~0-9A-Za-z-]+$
+                                                type: string
+                                              value:
+                                                items:
+                                                  minLength: 1
+                                                  type: string
+                                                minItems: 1
+                                                type: array
+                                            required:
+                                              - name
+                                              - value
+                                            type: object
                                           minItems: 1
                                           type: array
                                         host:
@@ -10218,9 +10389,16 @@ synchronizer enabled when server is configured:
                                         method:
                                           items:
                                             minLength: 1
+                                            pattern: ^[A-Z]+(-[A-Z]+)*$
                                             type: string
                                           minItems: 1
-                                          not: {}
+                                          type: array
+                                        path:
+                                          items:
+                                            minLength: 1
+                                            pattern: ^/[^?#%\\\x00-\x1f\x7f]*$
+                                            type: string
+                                          minItems: 1
                                           type: array
                                       type: object
                                   required:
@@ -10243,6 +10421,8 @@ synchronizer enabled when server is configured:
                                 anyOf:
                                   - required:
                                       - destClass
+                                  - required:
+                                      - headers
                                   - required:
                                       - host
                                   - properties:
@@ -10267,11 +10447,34 @@ synchronizer enabled when server is configured:
                                               - server
                                     required:
                                       - mcp
+                                  - required:
+                                      - method
+                                  - required:
+                                      - path
                                 properties:
                                   destClass:
                                     items:
                                       minLength: 1
                                       type: string
+                                    minItems: 1
+                                    type: array
+                                  headers:
+                                    items:
+                                      properties:
+                                        name:
+                                          minLength: 1
+                                          pattern: ^[!#$%&'*+.^_`|~0-9A-Za-z-]+$
+                                          type: string
+                                        value:
+                                          items:
+                                            minLength: 1
+                                            type: string
+                                          minItems: 1
+                                          type: array
+                                      required:
+                                        - name
+                                        - value
+                                      type: object
                                     minItems: 1
                                     type: array
                                   host:
@@ -10325,9 +10528,16 @@ synchronizer enabled when server is configured:
                                   method:
                                     items:
                                       minLength: 1
+                                      pattern: ^[A-Z]+(-[A-Z]+)*$
                                       type: string
                                     minItems: 1
-                                    not: {}
+                                    type: array
+                                  path:
+                                    items:
+                                      minLength: 1
+                                      pattern: ^/[^?#%\\\x00-\x1f\x7f]*$
+                                      type: string
+                                    minItems: 1
                                     type: array
                                 type: object
                             required:
@@ -12536,6 +12746,8 @@ synchronizer enabled when server is configured:
                                         - required:
                                             - destClass
                                         - required:
+                                            - headers
+                                        - required:
                                             - host
                                         - properties:
                                             llm:
@@ -12559,11 +12771,34 @@ synchronizer enabled when server is configured:
                                                     - server
                                           required:
                                             - mcp
+                                        - required:
+                                            - method
+                                        - required:
+                                            - path
                                       properties:
                                         destClass:
                                           items:
                                             minLength: 1
                                             type: string
+                                          minItems: 1
+                                          type: array
+                                        headers:
+                                          items:
+                                            properties:
+                                              name:
+                                                minLength: 1
+                                                pattern: ^[!#$%&'*+.^_`|~0-9A-Za-z-]+$
+                                                type: string
+                                              value:
+                                                items:
+                                                  minLength: 1
+                                                  type: string
+                                                minItems: 1
+                                                type: array
+                                            required:
+                                              - name
+                                              - value
+                                            type: object
                                           minItems: 1
                                           type: array
                                         host:
@@ -12617,9 +12852,16 @@ synchronizer enabled when server is configured:
                                         method:
                                           items:
                                             minLength: 1
+                                            pattern: ^[A-Z]+(-[A-Z]+)*$
                                             type: string
                                           minItems: 1
-                                          not: {}
+                                          type: array
+                                        path:
+                                          items:
+                                            minLength: 1
+                                            pattern: ^/[^?#%\\\x00-\x1f\x7f]*$
+                                            type: string
+                                          minItems: 1
                                           type: array
                                       type: object
                                   required:
@@ -12642,6 +12884,8 @@ synchronizer enabled when server is configured:
                                 anyOf:
                                   - required:
                                       - destClass
+                                  - required:
+                                      - headers
                                   - required:
                                       - host
                                   - properties:
@@ -12666,11 +12910,34 @@ synchronizer enabled when server is configured:
                                               - server
                                     required:
                                       - mcp
+                                  - required:
+                                      - method
+                                  - required:
+                                      - path
                                 properties:
                                   destClass:
                                     items:
                                       minLength: 1
                                       type: string
+                                    minItems: 1
+                                    type: array
+                                  headers:
+                                    items:
+                                      properties:
+                                        name:
+                                          minLength: 1
+                                          pattern: ^[!#$%&'*+.^_`|~0-9A-Za-z-]+$
+                                          type: string
+                                        value:
+                                          items:
+                                            minLength: 1
+                                            type: string
+                                          minItems: 1
+                                          type: array
+                                      required:
+                                        - name
+                                        - value
+                                      type: object
                                     minItems: 1
                                     type: array
                                   host:
@@ -12724,9 +12991,16 @@ synchronizer enabled when server is configured:
                                   method:
                                     items:
                                       minLength: 1
+                                      pattern: ^[A-Z]+(-[A-Z]+)*$
                                       type: string
                                     minItems: 1
-                                    not: {}
+                                    type: array
+                                  path:
+                                    items:
+                                      minLength: 1
+                                      pattern: ^/[^?#%\\\x00-\x1f\x7f]*$
+                                      type: string
+                                    minItems: 1
                                     type: array
                                 type: object
                             required:
@@ -14283,6 +14557,22 @@ synchronizer enabled when server is configured:
                           format: int64
                           minimum: 0
                           type: integer
+                        failOpenWindows:
+                          items:
+                            properties:
+                              closedAt:
+                                format: date-time
+                                maxLength: 64
+                                type: string
+                              openedAt:
+                                format: date-time
+                                maxLength: 64
+                                type: string
+                            required:
+                              - openedAt
+                            type: object
+                          maxItems: 8
+                          type: array
                         gate:
                           enum:
                             - redirecting
@@ -14406,8 +14696,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: storage-tls-ca
@@ -14429,8 +14719,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: storage-tls
@@ -14447,8 +14737,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: seccompprofiles.kubescape.io
@@ -14775,8 +15065,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: synchronizer
@@ -14991,8 +15281,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: synchronizer
@@ -15276,8 +15566,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -15295,8 +15585,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         kubescape.io/tier: core
         tier: ks-control-plane
@@ -15325,8 +15615,8 @@ synchronizer enabled when server is configured:
             app.kubernetes.io/managed-by: Helm
             app.kubernetes.io/name: kubescape-operator
             app.kubernetes.io/part-of: kubescape
-            app.kubernetes.io/version: 1.43.0
-            helm.sh/chart: kubescape-operator-1.43.0
+            app.kubernetes.io/version: 1.44.0
+            helm.sh/chart: kubescape-operator-1.44.0
             kubescape.io/ignore: "true"
             kubescape.io/tier: core
             tier: ks-control-plane
@@ -15346,7 +15636,7 @@ synchronizer enabled when server is configured:
                 - name: KS_API_AUTH_DISABLED
                   value: "true"
                 - name: HELM_RELEASE
-                  value: kubescape-operator-1.43.0
+                  value: kubescape-operator-1.44.0
                 - name: GOMEMLIMIT
                   value: 400MiB
                 - name: KS_LOGGER_LEVEL
@@ -15430,8 +15720,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: synchronizer
@@ -15472,8 +15762,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: synchronizer
@@ -15497,8 +15787,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: synchronizer
@@ -15525,8 +15815,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: kubescape-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0
-        helm.sh/chart: kubescape-operator-1.43.0
+        app.kubernetes.io/version: 1.44.0
+        helm.sh/chart: kubescape-operator-1.44.0
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: synchronizer
@@ -15543,8 +15833,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: rapid7-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0-private.rc1
-        helm.sh/chart: rapid7-operator-1.43.0-private.rc1
+        app.kubernetes.io/version: 1.44.0-private.rc1
+        helm.sh/chart: rapid7-operator-1.44.0-private.rc1
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete
@@ -15567,8 +15857,8 @@ synchronizer enabled when server is configured:
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: rapid7-operator
         app.kubernetes.io/part-of: kubescape
-        app.kubernetes.io/version: 1.43.0-private.rc1
-        helm.sh/chart: rapid7-operator-1.43.0-private.rc1
+        app.kubernetes.io/version: 1.44.0-private.rc1
+        helm.sh/chart: rapid7-operator-1.44.0-private.rc1
         kubescape.io/ignore: "true"
         tier: ks-control-plane
       name: node-agent-pod-delete

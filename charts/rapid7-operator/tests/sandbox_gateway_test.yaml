@@ -43,11 +43,11 @@ tests:
       # The processor and node-agent come from the same private-node-agent release: bump both.
       - equal:
           path: spec.template.spec.containers[?(@.name == "processor")].image
-          value: quay.io/armosec/sandbox-gateway-processor:v0.0.676
+          value: quay.io/armosec/sandbox-gateway-processor:v0.0.695
         template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
       - matchRegex:
           path: data["daemonset-template.yaml"]
-          pattern: 'image: "?quay\.io/armosec/node-agent:v0\.0\.676"?'
+          pattern: 'image: "?quay\.io/armosec/node-agent:v0\.0\.695"?'
         template: charts/kubescape-operator/templates/node-agent/template-configmap.yaml
       - contains:
           path: spec.template.spec.containers[?(@.name == "processor")].env
@@ -71,6 +71,11 @@ tests:
       - contains:
           path: spec.template.spec.containers[?(@.name == "node-controller")].args
           content: --report-receiver-url=https://report.armo.cloud
+        template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
+      # knowsListener: the private processor tag does not tell the chart it takes the listener port.
+      - contains:
+          path: spec.template.spec.containers[?(@.name == "processor")].args
+          content: --listener-port=18443
         template: charts/kubescape-operator/templates/sandbox-gateway/daemonset.yaml
       - contains:
           path: spec.template.spec.imagePullSecrets
