@@ -61,10 +61,12 @@ kubescape-operator:
         value: true
     image:
       repository: quay.io/armosec/node-agent
-      tag: v0.0.676
+      tag: v0.0.695
     # The upstream chart reads the private v0.0.x tag as a pre-v0.3.389 node-agent and then requires these two
     # when sandboxPolicy is enabled; current node-agents ignore them.
     sandboxPolicy:
+      # The private v0.0.x tags are versioned on their own line: skip upstream's node-agent version minimums.
+      privateBuild: true
       image: "unused-by-current-node-agent"
       controlRoot: /var/run/kubescape-sandbox
     resources:
@@ -86,4 +88,6 @@ kubescape-operator:
       # ARMO's processor build (masking + upload to the events collector) replaces the OSS one.
       image:
         repository: quay.io/armosec/sandbox-gateway-processor
-        tag: v0.0.676
+        tag: v0.0.695
+      # Built on sandbox-gateway v0.2.0, so it takes --listener-port; the chart cannot tell from a private tag.
+      knowsListener: true
